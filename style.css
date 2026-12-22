@@ -1,0 +1,55 @@
+/* Premades */
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    min-height: 100%;
+}
+
+#container {
+    border: 10px solid #C04A3A;
+    border-radius: 10px;
+
+    width: 80vh;
+    height: 80vh;
+
+    display: flex;
+    flex-direction: column;
+}
+
+#resize-btn {
+    font-size: 20px;
+    font-family: Roboto;
+    color: #F8F5EE;
+
+    background-color: #C04A3A;
+    
+    border: 0;
+    border-radius: 10px;
+    
+    width: 20vw;
+    
+    padding: 0.8em;
+    margin: 1vh;
+}
+
+/* Dom Manipulated */
+.rows {
+    display: flex;
+    flex: 1;
+}
+
+.plain {
+    background-color: #F8F5EE;
+
+    display: flex;
+    flex: 1;
+}
+
+.colored {
+    background-color: #0D0D0D;
+
+    display: flex;
+    flex: 1;
+}
