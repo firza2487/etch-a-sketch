@@ -6,10 +6,9 @@ This project is part of **[The Odin Project – Foundations](https://www.theodin
 
 ## Preview
 
-<!-- Replace with an actual screenshot of your application -->
 ![Etch-a-Sketch Preview](./assets/preview.png)
 
-**[Live Demo](YOUR-LIVE-DEMO-URL)** · **[Source Code](YOUR-GITHUB-REPOSITORY-URL)**
+**[Live Demo](https://firza2487.github.io/etch-a-sketch)** · **[Source Code](https://github.com/firza2487/etch-a-sketch)**
 
 ## Features
 
@@ -17,7 +16,6 @@ This project is part of **[The Odin Project – Foundations](https://www.theodin
 - **Dynamic Grid** — Customize the grid size to create different drawing resolutions.
 - **Clear Canvas** — Reset the sketchpad and start drawing from scratch.
 - **Responsive Layout** — Adapt the interface to different screen sizes.
-- **[Additional Feature]** — Add any extra functionality implemented in your project.
 
 ## Built With
 
@@ -34,7 +32,7 @@ This project is part of **[The Odin Project – Foundations](https://www.theodin
 1. Clone the repository:
 
    ```bash
-   git clone YOUR-GITHUB-REPOSITORY-URL
+   git clone https://github.com/firza2487/etch-a-sketch
    ```
 
 2. Navigate to the project directory:
